@@ -207,3 +207,86 @@ for (var i = 0; i < words.length; i++) {
 
 console.log("Text: " + text + "\nThe word 'the' appears " + count + " times.");
 
+
+
+             //    CHAPTER NO 26 - 30
+
+ //   QUESTION NO 01
+
+ let userNumInt = prompt("Enter a integer value" , "3.45214") ;
+
+ var num = Number (userNumInt);
+ var roundOffValue = Math.round(userNumInt);
+ var floorValue = Math.floor(userNumInt);
+ var ceilValue = Math.ceil(userNumInt);
+ 
+ console.log("Number : " + num + 
+  "\nround off value : " + roundOffValue + 
+  "\nFloor : " + floorValue + 
+  "\nceil : " + ceilValue);
+
+
+ //   QUESTION NO 02
+
+ let userNumNegFloatValue = prompt("Enter a negative float value" , "-2.673"); 
+
+ var num = Number (userNumNegFloatValue);
+ var roundOffValue = Math.round(userNumNegFloatValue);
+ var floorValue = Math.floor(userNumNegFloatValue);
+ var ceilValue = Math.ceil(userNumNegFloatValue);
+ 
+  console.log("Number : " + num + 
+  "\nround off value : " + roundOffValue + 
+  "\nFloor : " + floorValue + 
+  "\nceil : " + ceilValue);
+
+
+ //    QUESTION NO 03
+ 
+ var userNum = +prompt("Enter a number for absolute value" , "-4");
+ var userNumAbsValue = Math.abs(userNum);
+ console.log("The absolute value of " + userNum + " is " + userNumAbsValue );
+ 
+ 
+ //   QUESTION NO 04
+
+ var diceRandomValue = Math.floor(Math.random()*6);
+ console.log("Random Dice Value --> " + diceRandomValue);  
+
+
+ //   QUESTION NO 05
+
+ var cointoss = Math.floor(Math.random()*2) + 1;
+
+ if(cointoss == 2){
+  console.log(cointoss + "\nRandom Toss : Head");
+ }else{
+  console.log(cointoss + "\nRandom Toss : Tail");
+ }
+
+
+ //   QUESTION NO 06
+
+ var randomValue = Math.floor(Math.random()*100);
+ console.log("The random value between 1 and 100 : " + randomValue);
+
+
+ //   QUESTION NO 07
+
+ var userWeight = prompt("Enter your weight in kilograms" , "50.6 Kgs"); 
+ var userWeightInDecimal = parseFloat(userWeight);
+ console.log("Your weight in kilograms is " + userWeightInDecimal);
+
+
+ //   QUESTION NO 08
+
+ let randomSecretNum = Math.round(Math.random()*10);
+ let userGuess = +prompt("Guess the number between 1 and 10");
+
+  if (userGuess === randomSecretNum ){
+  alert("Wow !! You have guessed the correct Number");
+ }else{
+  alert("Try Again ! The Secret Number was '" + randomSecretNum + "'." );
+ }
+ 
+ 
