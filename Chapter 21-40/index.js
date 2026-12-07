@@ -290,3 +290,110 @@ console.log("Text: " + text + "\nThe word 'the' appears " + count + " times.");
  }
  
  
+
+         //  CHAPTER NO 31 - 34
+
+ //   QUESTION NO 01
+ 
+var currentDate = new Date();
+console.log("Current Date and Time: " + currentDate);
+
+
+//   QUESTION NO 02
+
+var currentDate = new Date();
+var currentMonth = currentDate.getMonth();
+let monthNamesArr = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+currentMonth = monthNamesArr[currentMonth];
+console.log("Current Month: " + currentMonth);
+
+
+//   QUESTION NO 03
+
+var currentDate = new Date();
+var currentDay = currentDate.getDay();
+let dayNamesArr = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+currentDay = dayNamesArr[currentDay];
+console.log("Today is " + currentDay);
+
+
+//   QUESTION NO 04
+
+var currentDate = new Date();
+var currentDay = currentDate.getDay();
+let daysArr = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+currentDay = daysArr[currentDay];
+
+if (currentDay === "Fri"){
+  console.log("Today is the blessed day")
+}else{
+  console.log("It's " + currentDay);
+}
+
+
+//   QUESTION NO 05
+
+var currentDate = new Date();
+var dayOfMonth = currentDate.getDate();
+
+if (dayOfMonth < 16) {
+    console.log("First fifteen days of the month");
+} else {
+    console.log("Last days of the month");
+}
+
+
+//   QUESTION NO 06
+
+var currentDate = new Date();
+var milliSec_since1Jan1970 = currentDate.getTime();
+var minutes = milliSec_since1Jan1970 / 60000 ;
+
+console.log("currentDate: " + currentDate +
+  "\nElapsed milliseconds since January 1, 1970: " + milliSec_since1Jan1970 +
+  "\nElapsed minutes since January 1, 1970: " + minutes);
+
+
+//   QUESTION NO 07
+
+var currentDate = new Date();
+var getHour = currentDate.getHours();
+
+if (getHour < 12){
+  console.log("it's A.M");
+}else{
+  console.log("it's P.M");
+}
+
+
+
+//    QUESTION NO 08
+
+var laterDate = new Date("Dec 31 2020");
+console.log(laterDate);
+
+
+
+//   QUESTION NO 09
+
+var dateObjRamadan2015 = new Date("June 18 2015");
+var currentDate = new Date();
+var difference = currentDate-dateObjRamadan2015;
+var daysPassed = Math.floor(difference / (1000*60*60*24));
+
+console.log(daysPassed + " days have passed since 1st Ramadan 2015");
+
+
+
+//    QUESTION NO 10
+
+var jan2015 = new Date("Jan 1, 2015  00:00:00");
+var currentDate = new Date("Dec 05, 2015 22:50:16");
+var difference = currentDate.getTime()-jan2015.getTime()
+var secPassed = Math.floor(difference/1000);
+
+console.log("On reference date: " + currentDate + ",\n" + 
+  secPassed + " seconds passed since 1st Jan 2015");
+
+
+
