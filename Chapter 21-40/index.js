@@ -1,5 +1,5 @@
 
-             //    CHAPTER NO 21 - 25
+//    CHAPTER NO 21 - 25
 
 //   QUESTION NO 01
 
@@ -42,7 +42,7 @@ alert("The character at index 3 in '" + word + "' is: " + charAtIndex);
 var firstName = prompt("Enter your first name:");
 var lastName = prompt("Enter your last name:");
 var fullName = firstName.concat(" ", lastName);
-alert("Hello, " + fullName + "!");      
+alert("Hello, " + fullName + "!");
 
 
 //   QUESTION NO 07
@@ -94,14 +94,14 @@ var invalidChars = ["@", ".", ",", "!"];
 var isValid = true;
 
 for (var i = 0; i < invalidChars.length; i++) {
-    if (username.includes(invalidChars[i])) {
-        isValid = false;
-        break;
-    } 
-      }
+  if (username.includes(invalidChars[i])) {
+    isValid = false;
+    break;
+  }
+}
 if (!isValid) {
-    alert("Please enter a valid username without special characters (@, ., ,, !).");
-}   
+  alert("Please enter a valid username without special characters (@, ., ,, !).");
+}
 
 
 //   QUESTION NO 14
@@ -111,16 +111,16 @@ var userInput = prompt("Welcome to ABC Bakery. What do you want to order?").toLo
 var found = false;
 
 for (var i = 0; i < A.length; i++) {
-    if (userInput === A[i]) {
-        found = true;
-        break;
-    }
+  if (userInput === A[i]) {
+    found = true;
+    break;
+  }
 }
 
 if (found) {
-    alert("Yes, " + userInput + " is available at ABC Bakery.");
+  alert("Yes, " + userInput + " is available at ABC Bakery.");
 } else {
-    alert("Sorry, " + userInput + " is not available at ABC Bakery.");
+  alert("Sorry, " + userInput + " is not available at ABC Bakery.");
 }
 
 
@@ -129,24 +129,24 @@ if (found) {
 let password = prompt("Enter your password:");
 let isCorrect = false;
 
- if (!isCorrect) {
+if (!isCorrect) {
   let hasAlphabet = false;
   let hasNumber = false;
-  let startsWithNumber = false; 
+  let startsWithNumber = false;
 
 
   if (password !== null && password.length >= 6) {
-    
-        let firstCharCode = password.charCodeAt(0);
+
+    let firstCharCode = password.charCodeAt(0);
     if (firstCharCode >= 48 && firstCharCode <= 57) {
       startsWithNumber = true;
     }
 
-    
+
     for (let i = 0; i < password.length; i++) {
       let charCode = password.charCodeAt(i);
 
-    
+
       if ((charCode >= 65 && charCode <= 90) || (charCode >= 97 && charCode <= 122)) {
         hasAlphabet = true;
       }
@@ -170,17 +170,17 @@ let isCorrect = false;
       "- Must be at least 6 characters long"
     );
   }
- }
+}
 
 
- //   QUESTION NO 16
+//   QUESTION NO 16
 
 var university = "University of Karachi";
 var universityArray = university.split("");
 var output = "";
 
 for (var i = 0; i < universityArray.length; i++) {
-    output += universityArray[i] + "\n";
+  output += universityArray[i] + "\n";
 }
 console.log("University Name:\n" + output);
 
@@ -209,92 +209,92 @@ console.log("Text: " + text + "\nThe word 'the' appears " + count + " times.");
 
 
 
-             //    CHAPTER NO 26 - 30
+//    CHAPTER NO 26 - 30
 
- //   QUESTION NO 01
+//   QUESTION NO 01
 
- let userNumInt = prompt("Enter a integer value" , "3.45214") ;
+let userNumInt = prompt("Enter a integer value", "3.45214");
 
- var num = Number (userNumInt);
- var roundOffValue = Math.round(userNumInt);
- var floorValue = Math.floor(userNumInt);
- var ceilValue = Math.ceil(userNumInt);
- 
- console.log("Number : " + num + 
-  "\nround off value : " + roundOffValue + 
-  "\nFloor : " + floorValue + 
+var num = Number(userNumInt);
+var roundOffValue = Math.round(userNumInt);
+var floorValue = Math.floor(userNumInt);
+var ceilValue = Math.ceil(userNumInt);
+
+console.log("Number : " + num +
+  "\nround off value : " + roundOffValue +
+  "\nFloor : " + floorValue +
   "\nceil : " + ceilValue);
 
 
- //   QUESTION NO 02
+//   QUESTION NO 02
 
- let userNumNegFloatValue = prompt("Enter a negative float value" , "-2.673"); 
+let userNumNegFloatValue = prompt("Enter a negative float value", "-2.673");
 
- var num = Number (userNumNegFloatValue);
- var roundOffValue = Math.round(userNumNegFloatValue);
- var floorValue = Math.floor(userNumNegFloatValue);
- var ceilValue = Math.ceil(userNumNegFloatValue);
- 
-  console.log("Number : " + num + 
-  "\nround off value : " + roundOffValue + 
-  "\nFloor : " + floorValue + 
+var num = Number(userNumNegFloatValue);
+var roundOffValue = Math.round(userNumNegFloatValue);
+var floorValue = Math.floor(userNumNegFloatValue);
+var ceilValue = Math.ceil(userNumNegFloatValue);
+
+console.log("Number : " + num +
+  "\nround off value : " + roundOffValue +
+  "\nFloor : " + floorValue +
   "\nceil : " + ceilValue);
 
 
- //    QUESTION NO 03
- 
- var userNum = +prompt("Enter a number for absolute value" , "-4");
- var userNumAbsValue = Math.abs(userNum);
- console.log("The absolute value of " + userNum + " is " + userNumAbsValue );
- 
- 
- //   QUESTION NO 04
+//    QUESTION NO 03
 
- var diceRandomValue = Math.floor(Math.random()*6);
- console.log("Random Dice Value --> " + diceRandomValue);  
+var userNum = +prompt("Enter a number for absolute value", "-4");
+var userNumAbsValue = Math.abs(userNum);
+console.log("The absolute value of " + userNum + " is " + userNumAbsValue);
 
 
- //   QUESTION NO 05
+//   QUESTION NO 04
 
- var cointoss = Math.floor(Math.random()*2) + 1;
+var diceRandomValue = Math.floor(Math.random() * 6);
+console.log("Random Dice Value --> " + diceRandomValue);
 
- if(cointoss == 2){
+
+//   QUESTION NO 05
+
+var cointoss = Math.floor(Math.random() * 2) + 1;
+
+if (cointoss == 2) {
   console.log(cointoss + "\nRandom Toss : Head");
- }else{
+} else {
   console.log(cointoss + "\nRandom Toss : Tail");
- }
+}
 
 
- //   QUESTION NO 06
+//   QUESTION NO 06
 
- var randomValue = Math.floor(Math.random()*100);
- console.log("The random value between 1 and 100 : " + randomValue);
-
-
- //   QUESTION NO 07
-
- var userWeight = prompt("Enter your weight in kilograms" , "50.6 Kgs"); 
- var userWeightInDecimal = parseFloat(userWeight);
- console.log("Your weight in kilograms is " + userWeightInDecimal);
+var randomValue = Math.floor(Math.random() * 100);
+console.log("The random value between 1 and 100 : " + randomValue);
 
 
- //   QUESTION NO 08
+//   QUESTION NO 07
 
- let randomSecretNum = Math.round(Math.random()*10);
- let userGuess = +prompt("Guess the number between 1 and 10");
+var userWeight = prompt("Enter your weight in kilograms", "50.6 Kgs");
+var userWeightInDecimal = parseFloat(userWeight);
+console.log("Your weight in kilograms is " + userWeightInDecimal);
 
-  if (userGuess === randomSecretNum ){
+
+//   QUESTION NO 08
+
+let randomSecretNum = Math.round(Math.random() * 10);
+let userGuess = +prompt("Guess the number between 1 and 10");
+
+if (userGuess === randomSecretNum) {
   alert("Wow !! You have guessed the correct Number");
- }else{
-  alert("Try Again ! The Secret Number was '" + randomSecretNum + "'." );
- }
- 
- 
+} else {
+  alert("Try Again ! The Secret Number was '" + randomSecretNum + "'.");
+}
 
-         //  CHAPTER NO 31 - 34
 
- //   QUESTION NO 01
- 
+
+//  CHAPTER NO 31 - 34
+
+//   QUESTION NO 01
+
 var currentDate = new Date();
 console.log("Current Date and Time: " + currentDate);
 
@@ -324,9 +324,9 @@ var currentDay = currentDate.getDay();
 let daysArr = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 currentDay = daysArr[currentDay];
 
-if (currentDay === "Fri"){
+if (currentDay === "Fri") {
   console.log("Today is the blessed day")
-}else{
+} else {
   console.log("It's " + currentDay);
 }
 
@@ -337,9 +337,9 @@ var currentDate = new Date();
 var dayOfMonth = currentDate.getDate();
 
 if (dayOfMonth < 16) {
-    console.log("First fifteen days of the month");
+  console.log("First fifteen days of the month");
 } else {
-    console.log("Last days of the month");
+  console.log("Last days of the month");
 }
 
 
@@ -347,7 +347,7 @@ if (dayOfMonth < 16) {
 
 var currentDate = new Date();
 var milliSec_since1Jan1970 = currentDate.getTime();
-var minutes = milliSec_since1Jan1970 / 60000 ;
+var minutes = milliSec_since1Jan1970 / 60000;
 
 console.log("currentDate: " + currentDate +
   "\nElapsed milliseconds since January 1, 1970: " + milliSec_since1Jan1970 +
@@ -359,9 +359,9 @@ console.log("currentDate: " + currentDate +
 var currentDate = new Date();
 var getHour = currentDate.getHours();
 
-if (getHour < 12){
+if (getHour < 12) {
   console.log("it's A.M");
-}else{
+} else {
   console.log("it's P.M");
 }
 
@@ -378,8 +378,8 @@ console.log(laterDate);
 
 var dateObjRamadan2015 = new Date("June 18 2015");
 var currentDate = new Date();
-var difference = currentDate-dateObjRamadan2015;
-var daysPassed = Math.floor(difference / (1000*60*60*24));
+var difference = currentDate - dateObjRamadan2015;
+var daysPassed = Math.floor(difference / (1000 * 60 * 60 * 24));
 
 console.log(daysPassed + " days have passed since 1st Ramadan 2015");
 
@@ -389,11 +389,119 @@ console.log(daysPassed + " days have passed since 1st Ramadan 2015");
 
 var jan2015 = new Date("Jan 1, 2015  00:00:00");
 var currentDate = new Date("Dec 05, 2015 22:50:16");
-var difference = currentDate.getTime()-jan2015.getTime()
-var secPassed = Math.floor(difference/1000);
+var difference = currentDate.getTime() - jan2015.getTime()
+var secPassed = Math.floor(difference / 1000);
 
-console.log("On reference date: " + currentDate + ",\n" + 
+console.log("On reference date: " + currentDate + ",\n" +
   secPassed + " seconds passed since 1st Jan 2015");
 
 
+
+//    CHAPTER NO 35 - 38
+
+//   QUESTION NO 01
+
+function dateAndTime() {
+  console.log(new Date());
+}
+
+dateAndTime();
+
+
+//    QUESTION NO 02
+
+var firstName = prompt("Enter your first name");
+var lastName = prompt("Enter your last name");
+
+function greeting() {
+  var fullName = firstName + " " + lastName;
+
+  console.log("Assalam-o-Alaikum," + fullName + " ! \nWelcome to our website");
+}
+
+greeting();
+
+
+//    QUESTION NO 03
+
+var n1 = +prompt("Num 1");
+var n2 = +prompt("Num 2");
+
+function addition() {
+  var sum = n1 + n2;
+  console.log("the sum is: " + sum);
+}
+
+addition();
+
+
+//   QUESSTION NO 04
+
+function calculator(num1, num2, operation) {
+  if (operation == "+") {
+    console.log("Operation: " + (num1 + num2));
+  } else if (operation == "-") {
+    console.log("Operation: " + (num1 - num2));
+  } else if (operation == "/") {
+    console.log("Operation: " + (num1 / num2));
+  } else if (operation == "*") {
+    console.log("Operation: " + (num1 * num2));
+  } else {
+    alert("Enter a correct operation");
+  }
+}
+
+var operation = prompt("num1 is 12 , num2 is 10\nEnter your desired operation \n i.e + , - , / , *");
+calculator(12, 10, operation);
+
+
+
+//   QUESTION NO 05
+
+function square(number) {
+  console.log("The square of " + number + " is --> " + number * number);
+}
+
+square(4);
+
+
+
+//   QUESTION NO 06
+
+function factorial(factorialNum) {
+  let backwardNums = [];
+
+  for (let numb = factorialNum; numb >= 1; numb--) {
+    backwardNums.push(numb);
+  }
+
+  let factorial = backwardNums[0] * backwardNums[1] * backwardNums[2] * backwardNums[3] * backwardNums[4] * backwardNums[5] * backwardNums[6];
+  console.log("The factorial of 7 is " + factorial);
+}
+
+factorial(7);
+
+
+
+//    QUESTION NO 07
+
+function counting(start , end) {
+
+ if (start == end){
+    alert("Both numbers are same");
+ }
+
+ for(let i = start; i <= end; i++){
+  console.log(i);
+ }
+  
+}
+
+var n1 = +prompt("start Num" , "3");
+var n2 = +prompt("End Num" , "9");
+counting(n1 , n2);
+
+
+
+//   QUESTION NO 08
 
