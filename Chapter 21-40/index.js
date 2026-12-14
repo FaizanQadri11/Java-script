@@ -505,3 +505,45 @@ counting(n1 , n2);
 
 //   QUESTION NO 08
 
+function calculateHypotenuse (base , perpendicular){    
+  
+  var sqr = (base*base) + (perpendicular*perpendicular);
+  var hypotenuse = Math.sqrt(sqr);
+  console.log("The hypotenuse is calculated as " + hypotenuse);
+}
+
+calculateHypotenuse(6 , 8);
+
+
+
+//   QUESTION NO 09
+
+function area(height , width) {
+    
+   let area = height * width
+   console.log("The area is calculated as " + area);
+
+}
+
+area(30 , 45);
+
+var height = 19;
+var width = 28;
+
+area(height , width);
+
+
+//   QUESTION NO 10
+
+function checkPalindrome(str) {
+  
+  let cleanedStr = str.toLowerCase();
+  let reversedStr = cleanedStr.split('').reverse().join('');
+    return cleanedStr == reversedStr; 
+}
+
+console.log(checkPalindrome("madam"));               
+console.log(checkPalindrome("Hello"));          
+
+
+
