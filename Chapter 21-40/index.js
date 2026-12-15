@@ -1,5 +1,5 @@
 
-//    CHAPTER NO 21 - 25
+                               //    CHAPTER NO 21 - 25
 
 //   QUESTION NO 01
 
@@ -209,7 +209,8 @@ console.log("Text: " + text + "\nThe word 'the' appears " + count + " times.");
 
 
 
-//    CHAPTER NO 26 - 30
+
+                            //    CHAPTER NO 26 - 30
 
 //   QUESTION NO 01
 
@@ -291,7 +292,7 @@ if (userGuess === randomSecretNum) {
 
 
 
-//  CHAPTER NO 31 - 34
+                               //  CHAPTER NO 31 - 34
 
 //   QUESTION NO 01
 
@@ -397,7 +398,7 @@ console.log("On reference date: " + currentDate + ",\n" +
 
 
 
-//    CHAPTER NO 35 - 38
+                            //    CHAPTER NO 35 - 38
 
 //   QUESTION NO 01
 
@@ -547,3 +548,71 @@ console.log(checkPalindrome("Hello"));
 
 
 
+//   QUESTION NO 11 
+
+function sentenceCase(text){
+    let words = text.split(" ");
+  
+    for (let i = 0; i < words.length; i++) {
+      words[i] = words[i].charAt(0).toUpperCase() + words[i].slice(1);
+  } 
+       return words.join(" "); 
+}
+
+let sentence = "the quick brown fox jumps over the lazy dog";
+console.log(sentenceCase(text));
+
+
+
+//    QUESTION NO 12
+
+function longWord(text) {
+  let textSplit = text.split(" ");
+  let longestWord = textSplit[0];
+  for(i = 0; i < textSplit.length ; i++){
+    if(textSplit[i].length > longestWord.length){
+      longestWord = textSplit[i];
+    
+    }
+  }
+  console.log("The longest word is " + longestWord); 
+}
+
+longWord("Web development tutorial");
+
+
+
+//   QUESTION NO 13
+
+function occurances(str , letter){
+   let count = 0;
+
+   for(let i = 0; i < str.length; i++){
+      if (str[i] === letter) {
+        count++;
+      }
+   }
+   
+   console.log(count);
+}
+
+occurances('JSResourceS.com', 'o');
+
+
+
+//   QUESTION NO 14
+
+function calCircumference(radius) {
+  let calc = 2 * 3.142 * radius;
+  console.log("The circumference is " + calc.toFixed(2));
+}
+
+calCircumference(13);
+  
+
+function calcArea(radius) {
+  let calc = 3.142 * (radius * radius);
+  console.log("The area is " + Math.round(calc));
+}
+
+calcArea(13);
