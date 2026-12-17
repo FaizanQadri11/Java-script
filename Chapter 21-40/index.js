@@ -616,3 +616,97 @@ function calcArea(radius) {
 }
 
 calcArea(13);
+
+
+                          //    CHAPTER 38 - 40
+
+//    QUESTION NO 01
+
+function power(a , b) {
+  
+  let result = 1;
+
+  if (b < 0) {
+    a = 1 / a;
+    b = Math.abs(b);
+  }
+
+  for (let i = 1; i <= b; i++) {
+     result *= a;
+   } 
+   
+   console.log("The result is " + result);
+ }
+
+power(2 , 3);
+power(2 , -2);
+
+
+
+//    QUESTION NO 02
+
+function leapYear(userYear) {
+  if(userYear % 400 == 0 || (userYear % 4 == 0 && userYear % 100 != 0)) {
+      console.log(userYear + " is a leap year");
+  }else{
+    console.log(userYear + " is not a leap year");
+  }
+  
+}
+
+let year = prompt("Enter a year" , "2020"); 
+leapYear(year);
+
+
+
+//   QUESTION NO 03
+
+function AreaOfTriangle(a, b, c) {
+  
+  function calc_s(a, b, c) {
+   return (a + b + c)/2 ;
+  
+}
+  
+  let s = calc_s(a, b, c);  
+  let area = Math.round(Math.sqrt(s*(s-a)*(s-b)*(s-c)));
+
+  console.log("The area of triangle is " + area);  
+}
+
+AreaOfTriangle(6, 8, 11);
+
+
+
+//   QUESTION NO 04
+
+function marks() {
+  var sub1 = 76;
+  var sub2 = 48;
+  var sub3 = 80;
+  var totalMarks = 300;
+
+  console.log("The Average of marks is " + average(sub1, sub2, sub3));
+  console.log("The overall percentage is " + percentage(sub1, sub2, sub3, totalMarks) + " %");
+ 
+  }   
+
+  function average(m1, m2, m3) {
+  var calcAvg = m1 + m2 + m3;
+  return calcAvg / 3;  
+  }
+
+  function percentage(m1, m2, m3, totalMarks) {
+  var calcperc =  m1 + m2 + m3;
+  return (calcperc / totalMarks)*100;
+  }
+
+
+marks();
+
+
+
+//    QUESTION NO 05
+
+
+
