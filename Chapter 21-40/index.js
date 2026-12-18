@@ -708,5 +708,14 @@ marks();
 
 //    QUESTION NO 05
 
+function custom_indexOf(myText, letter) {
+  for (let i = 0; i < myText.length; i++) {
+    if(myText[i] == letter) {
+     return i;      
+    }
+  }
+}
+
+console.log("The index is: ", custom_indexOf("Muhammad Faizan Mehboob", "h"));
 
 
